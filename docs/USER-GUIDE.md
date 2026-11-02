@@ -32,8 +32,11 @@ the **trim** it's applying (see below).
 
 Take a release build, or build it yourself (see the README). On macOS the VST3 goes in
 `/Library/Audio/Plug-Ins/VST3/` and the Audio Unit in `/Library/Audio/Plug-Ins/Components/`, and
-the installer puts them there. Rescan plugins in your host. It appears under
-**Allan Sargeant › Occluder**, category EQ.
+the installer puts them there. On Windows the VST3 goes in `C:\Program Files\Common Files\VST3\`
+and the standalone in `C:\Program Files\Occluder\`, and the installer puts them there too. The
+v0.1.2 installer and older put the VST3 in `C:\Program Files\Occluder\VST3\` instead, where no
+host looks: move it across by hand, or run a newer installer, which clears that copy away.
+Rescan plugins in your host. It appears under **Allan Sargeant › Occluder**, category EQ.
 
 Any channel layout works, mono to surround, as long as the output matches the input. Every
 channel gets the same curve.
