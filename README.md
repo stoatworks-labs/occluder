@@ -11,6 +11,8 @@
 A one-knob EQ that makes a recorded voice sound the way you hear your own, all the way from open
 ears to foam earplugs in. VST3 / AU / standalone, built with JUCE.
 
+The [project page](https://stoatworks-labs.com/software/occluder/) has the downloads, the [user guide](https://stoatworks-labs.com/software/occluder/guide/), the video and a demo you can click around in the browser.
+
 **Video:** [What it does, in 49 seconds](https://www.youtube.com/watch?v=g5Z5TZsy74k).
 Everything you hear in it went through the plugin.
 
