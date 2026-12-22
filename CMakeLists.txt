@@ -61,6 +61,20 @@ target_sources(Occluder
         Source/GUI/CurveDisplay.cpp
 )
 
+# macOS, the standalone only: ask for the microphone when the app starts. Never in the
+# plug-ins, where the permission belongs to the host.
+if(APPLE AND TARGET Occluder_Standalone)
+    target_sources(Occluder_Standalone PRIVATE
+        Source/Permissions/StoatworksPermissions.m
+        Source/Permissions/StandaloneMicrophone.m)
+    set_source_files_properties(Source/Permissions/StoatworksPermissions.m
+        Source/Permissions/StandaloneMicrophone.m
+        PROPERTIES COMPILE_OPTIONS -fobjc-arc)
+    target_link_libraries(Occluder_Standalone PRIVATE
+        "-framework AVFoundation" "-framework ApplicationServices"
+        "-framework CoreServices" "-framework Foundation")
+endif()
+
 target_compile_definitions(Occluder
     PUBLIC
         JUCE_WEB_BROWSER=0

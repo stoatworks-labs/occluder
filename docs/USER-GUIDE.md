@@ -82,4 +82,5 @@ the slope, a parametric EQ is the right tool.
 wrapper reports no preset selected until a host picks one. Apple's own `auval` passes clean.
 
 **The standalone app asks for the microphone** the first time it runs. It's for talking into, so
-it needs one. Nothing is recorded or sent anywhere.
+it needs one. Nothing is recorded or sent anywhere. If you said no, it reminds you when it starts and
+opens System Settings → Privacy & Security → Microphone, where you can turn it on.
